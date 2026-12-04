@@ -16,7 +16,7 @@ inside the guest is **opencharly/layer-firecracker#4**. Neither is described as 
   deployed on its own, so it carries no `disposable:`), and the two beds:
   `check-firecracker-app` (the artefact half, a pod) and `check-firecracker-posture` (the posture,
   inside a disposable VM).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 
 ## Load these skills first (R0)
 
@@ -54,7 +54,7 @@ inside the guest is **opencharly/layer-firecracker#4**. Neither is described as 
 
 ## Landing
 
-- PR-only; the org validator arms native auto-merge on PASS and `tag-on-merge` writes
-  `CHANGELOG/<CalVer>.md` from the PR body. Direct pushes to `main` are blocked.
+- PR-only; the org validator arms native auto-merge on PASS and `tag-on-merge` tags
+  the merge commit; the PR body is the squash commit. Direct pushes to `main` are blocked.
 - The authoritative rulebook is the umbrella `AGENTS.md` in `opencharly/opencharly`. Do not restate its
   rules here.
